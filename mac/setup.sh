@@ -19,6 +19,7 @@ run_step ./install_scripts/install_tmux.sh "$@"
 run_step ./install_scripts/install_vim.sh "$@"
 run_step ./install_scripts/install_neovim.sh "$@"
 run_step ./install_scripts/create_soft_links.sh "$@"
+run_step ./install_scripts/install_claude.sh "$@"
 run_step ./install_scripts/link_custom_exec.sh "$@"
 run_step ./install_scripts/install_cursor_fx.sh "$@"
 run_step ./install_scripts/install_desktop.sh "$@"
@@ -36,6 +37,7 @@ echo
 info "Manual steps left:"
 info "  - grant Accessibility permission to AeroSpace (System Settings > Privacy & Security)"
 info "  - open Raycast once and complete its onboarding"
+info "  - run 'claude' to log in, then add the oh-my-claudecode marketplace and run /oh-my-claudecode:omc-setup"
 info "  - log out and back in to apply keyboard/Dock/Mission Control defaults"
 
 echo

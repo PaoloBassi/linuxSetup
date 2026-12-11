@@ -17,6 +17,7 @@ Manual steps after the script:
 - allow AeroSpace to control Ghostty when asked on the first `alt-enter` (new windows open in the running instance)
 - grant Full Disk Access to the real sketchybar binary (`realpath $(which sketchybar)`, again after each `brew upgrade` of it: ad-hoc signed), then `brew services restart sketchybar`: the bell widget counts the notifications. Allow sketchybar to control System Events on the first click of the bell
 - require the password immediately after sleep, so `alt-ctrl-l` really locks: `sysadminctl -screenLock immediate -password -`
+- run `claude` to log in, then `/plugin marketplace add Yeachan-Heo/oh-my-claudecode` and `/oh-my-claudecode:omc-setup`
 - log out and back in, so keyboard/Dock/Mission Control defaults are applied
 - `p10k configure` if you want to reconfigure the prompt
 
@@ -34,7 +35,7 @@ Manual steps after the script:
 | fzf from git              | Homebrew fzf                           |
 
 # Shared vs mac-only files
-Shared with Linux (symlinked from `../install_scripts/files`): `nvim/`, `vimrc`, `plugins.vim`, `gitconfig`, `p10k.zsh`, `eza_colors.zsh`, `agignore`, bat theme, wallpaper.
+Shared with Linux (symlinked from `../install_scripts/files`): `nvim/`, `vimrc`, `plugins.vim`, `gitconfig`, `p10k.zsh`, `eza_colors.zsh`, `agignore`, bat theme, wallpaper, `claude/` (global `CLAUDE.md` imported into `~/.claude/CLAUDE.md`, OMC config seed).
 
 Mac-only (`files/`): `zshrc`, `tmux.conf.local`, `ghostty/`, `aerospace/`, `sketchybar/`, `borders/`, `vim/macos.vim` (clipboard override), `scripts/`.
 

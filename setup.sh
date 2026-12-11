@@ -15,6 +15,7 @@ source install_scripts/declarations.sh
 ./install_scripts/install_extras.sh
 ./install_scripts/install_yazi.sh
 ./install_scripts/install_starship.sh
+./install_scripts/install_claude.sh
 ./install_scripts/link_custom_exec.sh
 
 echo
